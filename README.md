@@ -167,23 +167,23 @@ The page verifies users' identity to access a private account, restricted featur
 
 ![Resident portal showing the submitted assistance request and its request number](screenshots/05-login-register-page.png)
 
-### 3. Resident submits an assistance request
+### 3. Resident prepares a typhoon relief request
 
-The resident’s **My Requests** page shows the newly filed request and its initial status.
+The resident’s **My Requests** page shows the newly filed request and its initial status. The resident describes the typhoon damage, asks for drinking water and food packs, and enters the location before submitting the request.
 
-![Resident portal showing the submitted assistance request and its request number](screenshots/01-resident-request.png)
+![Resident filling out the typhoon relief request form](screenshots/01-resident-request.png)
 
-### 4. LGU staff review and update the request
+### 4. LGU staff review the incoming request
 
-The staff **Request Queue** shows the same request with its priority, assigned team, status, and update for the resident.
+The staff Request Queue shows the typhoon relief request as REQ-3. It has Medium priority, its status is Pending, and a response team has yet to be assigned.
 
-![Staff queue showing the request assignment, status, and resident update](screenshots/02-staff-update.png)
+![Staff queue showing REQ-3 as Pending and Unassigned](screenshots/02-staff-update.png)
 
-### 5. Resident views the saved update
+### 5. Resident sees the team assignment
 
-The resident opens the request again to see the status and note saved by staff.
+In My Requests, the resident sees that REQ-3 is now Assigned to the Pinagtongulan Clearing Operation Team.
 
-![Resident portal showing the updated status and staff note for the same request](screenshots/03-resident-result.png)
+![Resident view showing REQ-3 assigned to the Pinagtongulan Clearing Operation Team](screenshots/03-resident-result.png)
 
 ## Known Limitations
 
