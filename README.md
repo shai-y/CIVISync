@@ -205,8 +205,9 @@ In My Requests, the resident sees that REQ-3 is now Assigned to the Pinagtongula
 | Shaira Robledo | Main Programmer |
 | Samantha Isabel Perez | Documenter |
 
+<p>Early Java prototype contributed by ReinLander: <b> [https://github.com/shai-y/CIVISync/commit/e802ba3aa5a619d47a6c409216a079531611894a]</b></p> </p>
+
 ## 🎓 Acknowledgements
 
 CIVISync was developed for OOP 101 at Batangas State University, Alangilan Campus. The team thanks its instructor and classmates for their feedback throughout the project.
 
-<p>Early Java prototype contributed by ReinLander: <b> [https://github.com/shai-y/CIVISync/commit/e802ba3aa5a619d47a6c409216a079531611894a]</b></p> </p>
