@@ -119,7 +119,7 @@ If your existing CIVISync database already contains these tables and your projec
 
 Open `src/main/resources/application.properties`. Check the database name and port in `spring.datasource.url` and the account in `spring.datasource.username`.
 
-For the team's local setup, the application account is `lgu_app`. On a fresh installation, create that local MariaDB user and grant it `SELECT`, `INSERT`, and `UPDATE` on `lgu_assist_oop.*`. Supply its password using the local configuration referenced by `spring.datasource.password`. Keep the actual password out of the repository.
+For the team's local setup, the application account is `lgu_app`. On a fresh installation, create that local MariaDB user and grant it `SELECT`, `INSERT`, and `UPDATE` on `lgu_assist_oop.*`. Supply its password using the local configuration referenced by `spring.datasource.password`. Keep the actual password out of the repository. Set $env:LGU_DB_PASSWORD = 'your-local-database-password' in the same PowerShell window used to launch the app.
 
 ### 4. Start CIVISync
 
