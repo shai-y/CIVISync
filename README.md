@@ -35,7 +35,7 @@ The project addresses two questions that arise after a request is filed: **Who i
 - Keep a record of request details, assignments, and staff updates.
 - Give residents access to public advisories and municipal contact information.
 
-## 👥 Target Users and Features
+## Target Users and Features
 
 | User | What they can do |
 | --- | --- |
@@ -50,7 +50,7 @@ The project addresses two questions that arise after a request is filed: **Who i
 3. A staff member reviews the details, selects a priority, assigns a team when appropriate, and saves an update.
 4. The resident opens **My Requests** to read the latest status and note.
 
-## 🗃️ Data Handling
+## Data Handling
 
 | MariaDB table | What it stores |
 | --- | --- |
@@ -81,7 +81,7 @@ res.getWriter().print(account.landingPage());
 
 The security configuration also checks the user’s role when a protected page or API is requested.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Part of the project | Technologies |
 | --- | --- |
@@ -140,7 +140,7 @@ Open the localhost address using the port shown in the Spring Boot startup log. 
 5. Open **Request Queue** and find the request filed in step 1. Select the test team, set the status to **Assigned**, enter a note under **Update for resident**, and click **Save update**.
 6. Return to the resident’s browser window and refresh **My Requests**. Open the same request number and confirm that the status is **Assigned** and the note matches what staff entered.
 
-## 📂 Project Structure
+## Project Structure
 
 | Location | Purpose |
 | --- | --- |
@@ -197,7 +197,7 @@ In My Requests, the resident sees that REQ-3 is now Assigned to the Pinagtongula
 - Show a timeline of status changes so residents can follow a request from submission to resolution.
 - Let staff filter past requests by barangay and date to review patterns in assistance needs.
 
-## 🤝 Contributors
+## Contributors
 
 | Team member | Primary role |
 | --- | --- | 
